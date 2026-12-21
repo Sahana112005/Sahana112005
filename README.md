@@ -1,98 +1,18 @@
-### Python Developer | AI & ML Enthusiast | Aspiring Full-Stack Developer
+# 💫 About Me:
+👩‍💻 About Me<br><br>🎓 I'm a 4th-year B.Tech Computer Science student at Sree Vahini Institute of Science and Technology.<br><br>🔭 I'm currently working on Full-Stack Development and AI/ML projects.<br><br>🤝 I'm looking to collaborate on Python, AI/ML, and Web Development projects.<br><br>🌱 I'm currently learning Advanced Python, FastAPI, React.js, and Machine Learning.<br><br>💡 I'm interested in building real-world applications and solving practical problems through technology.<br><br>💬 Ask me about Python, FastAPI, React.js, HTML, CSS, JavaScript, and MySQL.<br><br>⚡ Fun fact: I love turning ideas into working projects and continuously learning new technologies!<br><br>🎯 My goal is to become a skilled Software Developer and contribute to innovative projects.
 
-Interested in Python Development, Artificial Intelligence, Machine Learning and building real-world applications.
 
----
+## 🌐 Socials:
+[![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@ML Sahana) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mlsahana2005@gmail.com) 
 
-## 👋 About Me
-
-- 🎓 B.Tech Computer Science Engineering student at Sree Vahini Institute of Science and Technology (2023–2027).
-- 💻 Interested in Python Development and Full-Stack Development.
-- 🤖 Exploring Artificial Intelligence, Machine Learning and Natural Language Processing.
-- 🚀 Experienced in building applications using FastAPI, React.js and MySQL.
-- 🌱 Passionate about learning new technologies and solving real-world problems.
-
----
-
-## 🛠️ Technical Skills
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,fastapi,react,js,html,css,tailwind,mysql,sqlite,git,github,vscode](https://skillicons.dev/icons?i=python,fastapi,react,js,html,css,tailwind,mysql,sqlite,git,github,vscode)" />
-\</p>
+# 💻 Tech Stack:
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Sahana112005&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Sahana112005&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Sahana112005&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=Sahana112005&icon=4&color=2)](https://visitcount.itsvg.in)
 
-## 📚 Currently Learning
-
-\<p>   \<img src="[https://img.shields.io/badge/Machine_Learning-412991?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Machine_Learning-412991?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NLP-0A66C2?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/NLP-0A66C2?style=for-the-badge\&logo=google\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Artificial_Intelligence-6C3483?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Artificial_Intelligence-6C3483?style=for-the-badge\&logo=openai\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Backend_Development-117A65?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/Backend_Development-117A65?style=for-the-badge\&logo=fastapi\&logoColor=white)" /> \</p>
-
----
-
-## 🔗 Featured Projects
-
-- [**VerifyAI – Fake Job & Internship Verification**](https://github.com/Sahana112005/Fake-Job-Internship-Verification) – ML-powered application that analyzes job and internship offers to identify suspicious and potentially fraudulent opportunities.
-
-- [**Employee Management System**](https://github.com/Sahana112005/Employee-Management) – Full-stack application for employee management with authentication, CRUD operations and dashboard.
-
-- [**Priority To-Do List**](https://github.com/Sahana112005/priority-todo-list) – Task management application with priority levels, deadlines and status tracking.
-
-- [**MeshWeaver – Distributed Task Queue**](https://github.com/AnushreeKasturi/MeshWeaver-group3) – Distributed systems project involving Kademlia DHT peer discovery and peer liveness monitoring. My contribution: Member C.
-
----
-
-## 💼 Internship Experience
-
-**V-HUB IT Consulting Services Private Limited**
-
-- Full-Stack Development Intern.
-- Worked on an Employee Management System.
-- Used Python, FastAPI, React.js and MySQL.
-
-**Infotact Solutions – MeshWeaver Project**
-
-- Worked as Member C in a collaborative project.
-- Implemented DHT peer discovery and peer liveness monitoring.
-- Used Python, Asyncio and Pytest.
-
----
-
-## 🎓 Education
-
-**B.Tech – Computer Science and Engineering**
-
-Sree Vahini Institute of Science and Technology
-
-2023–2027 | CGPA: 9.1
-
----
-
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Sahana112005&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Sahana112005\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sahana112005&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sahana112005\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=Sahana112005&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Sahana112005\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
----
-
-## 🤝 Connect With Me
-
-\<p>
-&#x20; \<a href="[https://github.com/Sahana112005](https://github.com/Sahana112005)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/marimganti-lakshmi-sahana-b3a8742a5](https://www.linkedin.com/in/marimganti-lakshmi-sahana-b3a8742a5)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-\</p>
-
----
-
-\<p align="center">
-&#x20; ✨ Learning • Building • Growing ✨
-\</p>
-
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
