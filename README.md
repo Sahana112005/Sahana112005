@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 I'm a 4th-year B.Tech Computer Science student at Sree Vahini Institute of Science and Technology.<br><br>🔭 I'm currently working on Full-Stack Development and AI/ML projects.<br><br>🤝 I'm looking to collaborate on Python, AI/ML, and Web Development projects.<br><br>🌱 I'm currently learning Advanced Python, FastAPI, React.js, and Machine Learning.<br><br>💡 I'm interested in building real-world applications and solving practical problems through technology.<br><br>🎯 My goal is to become a skilled Software Developer and contribute to innovative projects.<br>
+🎓 I'm a 4th-year B.Tech Computer Science student.<br><br>🔭 I'm currently working on Full-Stack Development and AI/ML projects.<br><br>🤝 I'm looking to collaborate on Python, AI/ML, and Web Development projects.<br><br>🌱 I'm currently learning Advanced Python, FastAPI, React.js, and Machine Learning.<br><br>💡 I'm interested in building real-world applications and solving practical problems through technology.<br><br>🎯 My goal is to become a skilled Software Developer and contribute to innovative projects.<br>
 
 
 ## 🌐 Socials:
