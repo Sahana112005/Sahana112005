@@ -80,13 +80,6 @@
 - Built using React.js, FastAPI, and MySQL.
 - Includes employee CRUD operations, login, search, and dashboard features.
 
-## 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=Sahana112005&theme=radical&hide_border=false&include_all_commits=true&count_private=true)
-
-![](https://nirzak-streak-stats.vercel.app/?user=Sahana112005&theme=radical&hide_border=false)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Sahana112005&theme=radical&hide_border=false&layout=compact)
 
 ## 🏆 GitHub Trophies
 
